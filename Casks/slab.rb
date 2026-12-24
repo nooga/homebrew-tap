@@ -1,6 +1,6 @@
 cask "slab" do
-  version "0.0.25"
-  sha256 "27c5b82b1bbb825565ad0d43b04841ca693a79d311a0a223944abfc4d7192424"
+  version "0.0.26"
+  sha256 "546a7f3d97dbe38dfc7d487e8ae0f16314db1ed1d86bc33f99f1d11018adf035"
 
   url "https://github.com/nooga/slab/releases/download/v#{version}/Slab.zip"
   name "Slab"
